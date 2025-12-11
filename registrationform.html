@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reg.css">
+    <title>Form</title>
+</head>
+    <body>
+    <h1>Course Registration Form</h1>  
+    <form action="success.html">         
+     <fieldset>
+         <legend>PersonL Details</legend>
+             <table>
+            <tr>
+            <td><label for="First Name">First Name*</label></td>
+            <td><input type="text" name="firstname" id="firstname" placeholder="Eg:Siva" required/>
+                <p>Enter your First Name </p>
+            </td>
+    
+        </tr>
+            <tr>    
+            <td> <label for="Surname">Surname</label></td>
+            <td><input type="text" name="surname" id="surname" placeholder="Eg:Kamini"/>
+            <p>Enter your Surname(Optional)</p></td>
+            
+        </tr>
+            <tr>
+            <td><label for="Mobile Number">Mobile Number*</label></td>
+            <td> <input type="tel" name="mobile number" placeholder="Eg:1234567890" pattern="[6-9][0-9]{9}" required/>
+            <p>Enter your 10 digit mobile Number</p></td>
+            
+        </tr>
+            <tr>
+            <td><label for="email">Email*</label></td>
+            <td><input type="Email" name="Email" placeholder="Eg:Siva@gmail.com" pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$" required>
+            <p>Enter a valid Email address</p>
+        <img class="valid" src="https://media.gettyimages.com/id/1088802528/vector/tick-icon-vector-symbol.jpg?s=2048x2048&w=gi&k=20&c=fGQpbhHUbLx6UNhIxQl-rrDure796W49yzbgwDTLQu4=" alt="valid"/>
+        <img class="invalid" src="https://media.gettyimages.com/id/1414060395/vector/inflatable-error-cross-icon.jpg?s=612x612&w=gi&k=20&c=Nj1ObAQDobQTHETfLKocJbc-wIjhkMF2TAxhLbTJSWw=" alt="invalid"/>
+     
+       </td> 
+            
+        </tr>
+            <tr> 
+            <td> <label for="password">Password*</label></td>
+            <td><input type="password" name="password" required>
+            <p>Set a Strong Password</p></td>
+            
+        </tr>
+         <tr> 
+            <td><label for="password">Confirm Password*</label></td>
+            <td><input type="password" name="password" required>
+                        <p>Enter a valid Password</p></td>
+
+        </tr>
+         <tr>
+            <td><label for="DOB">DOB*</label></td>
+            <td><input type="date" name="dob" required><br/> 
+                
+        <img class="valid" src="https://media.gettyimages.com/id/1088802528/vector/tick-icon-vector-symbol.jpg?s=2048x2048&w=gi&k=20&c=fGQpbhHUbLx6UNhIxQl-rrDure796W49yzbgwDTLQu4=" alt="valid"/>
+        <img class="invalid" src="https://media.gettyimages.com/id/1414060395/vector/inflatable-error-cross-icon.jpg?s=612x612&w=gi&k=20&c=Nj1ObAQDobQTHETfLKocJbc-wIjhkMF2TAxhLbTJSWw=" alt="invalid"/>
+            <p>Enter your Date of Birth</p></td>
+            
+        </tr>
+         <tr>
+            <td><label>Gender*</label></td>
+            <td>
+             
+             <input type="radio" name="gender" value="Male">
+             <label for="Male">Male</label>
+         <input type="radio" name="gender" value="Female">
+         <label for="Male">Female</label>
+         <input type="radio" name="gender" value="Others">
+         <label for="Male">Others</label>
+         <p>Select Your Gender</p>
+       </td>
+       
+        </tr>
+        <tr>
+            <td>
+                <label for="Institute Name">Institute Name</label></td>
+                <td><input type="institute" name="Institute Name" value="Tap Academy" readonly/>
+            </td>
+        </tr>
+            <tr>
+             <td><label for="Select Country">Select Country</label></td>
+            <td><select name="select country" id="sc">
+            <option value="---Select Option---">---Select Option---</option>
+            <option value="india">INDIA</option>
+            <option value="japan">Japan</option>
+            <option value="jermeny">Jermeny</option>
+            <option value="AUS">AUS</option>
+            <option value="USA">USA</option>
+         </select>
+        <p>Select your Country</p></td> 
+         
+        </tr>
+            <tr>     
+            <td><label for="Upload Picture">Upload Picture*</label></td>
+            <td><input type="file" name="Upload Picture" required >
+            <p>Upload your Picture here...that should be in png/jpg</p></td>    
+        </tr>
+        </table>            
+    </fieldset>        
+        <fieldset>
+        <legend>Course Details</legend>
+        <table>
+        <tr>
+            <td><label>Select Course</label></td>
+        <td><select name="Select course" id="scr">
+            <option value="---Select Option---">---Select Option---</option>
+            <option value="Java">Java Full Stack</option>
+            <option value="python">python Full Stack</option>
+            <option value="MYSQL">MYSQL</option>
+            <option value="Mern Stack">Mern Stack</option>
+            <option value="C++">C++</option>
+            </select><p>Select Course which would you like</p>
+        </td>
+    </tr>
+        <tr> 
+            <td><label for="Delivery Mode">Delivery Mode</label></td>
+        <td><input type="radio" name ="Delivery Mode" value="online"/><label for="Online">Online</label>
+        <input type="radio" name ="Delivery Mode" value="offline"/><label for="Offline">Offline</label><p>Select the mode which would you Prefer</p></td>
+    </tr>
+        <tr>
+            <td><label for="Comments">Comments:</label></td><br/>
+            <td><textarea name="Comments" id="Comments" rows="5" cols="40"  placeholder="Drop your thougnts and suggestions here...."></textarea><br/></td>
+    </tr>
+    </table>
+    </fieldset> 
+    <table>
+         <tr>
+    <td><input type="reset"/><td>
+    </tr>
+    <tr>
+        <td><input type="submit"/></td>
+    </tr>
+    </table> 
+    </form>  
+</body>
+</html>
